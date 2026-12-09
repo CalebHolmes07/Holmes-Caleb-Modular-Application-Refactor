@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persistent Study Queue</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Persistent Study Queue</h1>
+        <p>Add tasks and organize your study schedule. Your tasks and filter preference are saved in this browser.</p>
+
+        <form id="taskForm">
+            <label for="taskInput">Study Task</label>
+            <input type="text" id="taskInput"
+                placeholder="Enter a study task" required>
+
+            <label for="priorityInput">Priority</label>
+            <select id="priorityInput">
+                <option value="normal">Normal</option>
+                <option value="high">High</option>
+            </select>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <section>
+            <label for="filterSelect">Filter Tasks</label>
+            <select id="filterSelect">
+                <option value="all">All Tasks</option>
+                <option value="active">Active</option>
+                <option value="completed">Completed</option>
+            </select>
+        </section>
+
+        <ul id="taskList" aria-label="Study tasks"></ul>
+        <p id="taskCount" aria-live="polite"></p>
+
+        <section class="data-controls" aria-labelledby="dataHeading">
+            <h2 id="dataHeading">Your Data</h2>
+            <p>Tasks and your selected filter are stored in this browser only.</p>
+            <button id="clearDataButton" type="button" class="clear-button">
+                Clear My Data
+            </button>
+            <p id="statusMessage" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+</body>
+</html>

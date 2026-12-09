@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 30px;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    color: #555;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input, select, button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    background-color: #2459a6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #173e78;
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 3px solid #f0a000;
+    outline-offset: 2px;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #eef2f7;
+    border-radius: 5px;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+li.high {
+    border-left: 5px solid #d97706;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.task-buttons button {
+    font-size: 13px;
+}
+
+.data-controls {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #d5dce5;
+}
+
+.data-controls h2 {
+    font-size: 18px;
+}
+
+.clear-button {
+    background-color: #9b2c2c;
+}
+
+.clear-button:hover {
+    background-color: #742020;
+}
+
+#statusMessage {
+    min-height: 1.5em;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+
+    main {
+        padding: 18px;
+    }
+
+    li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
